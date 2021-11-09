@@ -1,0 +1,3 @@
+- MQ3/MQ5 sensor
+- 2 X Raspberry Pi (version 3 or higher)
+- Battery Pack (5v)
